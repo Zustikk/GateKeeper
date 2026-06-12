@@ -1,0 +1,50 @@
+settings:
+  # Operational mode of the plugin:
+  # "INDIVIDUAL" - Each player must complete tasks on their own. Progress is saved per player.
+  # "GLOBAL"     - Progress is shared server-wide (e.g., if server age or mob kills are met, it unlocks for everyone).
+  mode: "INDIVIDUAL"
+
+dimensions:
+  # Configuration settings for The Nether dimension
+  nether:
+    # If true, this dimension is unlocked by default for everyone, bypassing all requirements.
+    enabled: false
+
+    unlock-conditions:
+      # Number of in-game days that must pass since the world creation to unlock this dimension.
+      # Set to 0 to disable this requirement. (Only works properly in GLOBAL mode).
+      days-passed: 0
+
+      # The exact Minecraft item ID that a player must hold in their inventory to unlock the gateway.
+      # Use official Spigot/Vanilla names (e.g., "minecraft:diamond"). Set to "NONE" to disable.
+      required-item: "NONE"
+
+      # The exact EntityType name of the mob that needs to be hunted.
+      # Must match official Spigot EntityType names in UPPERCASE (e.g., "ZOMBIE", "WITHER", "BLAZE").
+      mob-type: "ZOMBIE"
+
+      # The total amount of the specified mob type that must be killed to successfully unlock the dimension.
+      # Set to 0 to disable the mob kill requirement.
+      mob-amount: 100
+
+  # Configuration settings for The End dimension
+  the_end:
+    # If true, this dimension is unlocked by default for everyone, bypassing all requirements.
+    enabled: false
+
+    unlock-conditions:
+      # Number of in-game days that must pass since the world creation to unlock this dimension.
+      # Set to 0 to disable this requirement. (Only works properly in GLOBAL mode).
+      days-passed: 0
+
+      # The exact Minecraft item ID that a player must hold in their inventory to unlock the gateway.
+      # Use official Spigot/Vanilla names (e.g., "minecraft:netherite_ingot"). Set to "NONE" to disable.
+      required-item: "NONE"
+
+      # The exact EntityType name of the mob/boss that needs to be hunted.
+      # Must match official Spigot EntityType names in UPPERCASE (e.g., "WARDEN", "ENDER_DRAGON", "WITHER").
+      mob-type: "WARDEN"
+
+      # The total amount of the specified mob type that must be killed to successfully unlock the dimension.
+      # Set to 0 to disable the mob kill requirement.
+      mob-amount: 1ы
