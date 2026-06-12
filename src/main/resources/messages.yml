@@ -1,0 +1,32 @@
+prefix: "§8[§bGateKeeper§8] §r"
+
+commands:
+  no-permission: "§cYou do not have permission to execute this command!"
+  player-only: "§cThis command can only be executed by a player."
+  usage: "§eUsage: /gatekeeper <reload|unlock|lock|status>"
+  invalid-dimension: "§cUnknown dimension! Use 'nether' or 'the_end'."
+  admin-usage: "§cUsage: /gatekeeper [subcommand] <player> <nether|the_end>"
+  reload-success: "§aConfiguration and messages successfully reloaded!"
+  access-changed: "§aAccess to §e[dimension] §afor §e[target] §ahas been set to: §f[status]"
+  target-notification-unlock: "§aYou have been granted access to the §e[dimension]§a!"
+  target-notification-lock: "§cYour access to the §e[dimension] §chas been revoked."
+  status-others-no-perm: "§cYou do not have permission to check other players!"
+
+status:
+  header: "§e=== Dimension Status for [target] ==="
+  nether: "§7Nether: "
+  end: "§7The End: "
+  unlocked: "§aUNLOCKED"
+  locked: "§cLOCKED"
+
+progression:
+  mob-kill-increment: "§eProgress [dimension]: Killed [current]/[required] [mob] (Remaining: [remaining])"
+  dimension-unlocked: "§aYou have successfully unlocked access to the [dimension]!"
+
+dimensions:
+  nether:
+    portal-creation-blocked: "§cThe Nether is locked! You need to kill [remaining] more Zombies."
+    teleport-blocked: "§cAccess to the Nether is denied! Kill [remaining] Zombies first."
+  the_end:
+    portal-creation-blocked: "§cThe End is locked! Defeat the Warden ([remaining] left) to open it."
+    teleport-blocked: "§cThe Gateway to The End is closed! Defeat the Warden ([remaining] left)."

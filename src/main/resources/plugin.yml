@@ -1,0 +1,13 @@
+name: GateKeeper
+description: A progression plugin to gate dimension access behind time, items, or mob kills.
+prefix: GateKeeper
+version: '1.0'
+
+main: Zustikk.gateKeeper.GateKeeper
+api-version: '1.13'
+load: POSTWORLD
+commands:
+  gatekeeper:
+    description: Main command to manage world locks and player progress.
+    permission: gatekeeper.use
+    aliases: [wlock, worldlock, gk]
